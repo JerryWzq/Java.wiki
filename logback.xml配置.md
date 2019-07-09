@@ -1,4 +1,4 @@
-`<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <configuration
 		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 		xsi:noNamespaceSchemaLocation="http://www.padual.com/java/logback.xsd"
@@ -186,4 +186,4 @@
 <logger name="com.techsure.collector.server.cache" level="INFO" additivity="false">
 	<appender-ref ref="CACHE"/>
 </logger>
-</configuration>`
+</configuration>
